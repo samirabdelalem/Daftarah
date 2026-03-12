@@ -11,8 +11,10 @@
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
+    "scheme": "smartpos",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartpos.app"
     },
     "android": {
       "adaptiveIcon": {
@@ -21,10 +23,32 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
+      "package": "com.smartpos.app",
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "static",
+      "description": "Smart POS - Offline Capable Point of Sale",
+      "themeColor": "#007AFF",
+      "backgroundColor": "#FFFFFF",
+      "display": "standalone",
+      "scope": "/",
+      "startUrl": "/",
+      "shortName": "SmartPOS"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sharing",
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow SmartPOS to access your camera to scan barcodes."
+        }
+      ]
+    ]
   }
 }
